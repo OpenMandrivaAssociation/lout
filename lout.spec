@@ -13,6 +13,7 @@ License:	GPL
 Url:		https://lout.sourceforge.net/
 BuildRoot:	%{_tmppath}/%{name}-%{version}-%{release}-buildroot
 
+BuildRequires:	make
 %description
 Lout is a high-level language for document formatting.  Lout reads a
 high-level description of a document (similar in style to LaTeX) and can
