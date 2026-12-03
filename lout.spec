@@ -1,6 +1,6 @@
 %define	name	lout
 %define	version	3.31
-%define release	8
+%define release	9
 
 Summary:	The Lout document formatting language
 Name:		%{name}
